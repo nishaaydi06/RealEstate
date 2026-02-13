@@ -47,7 +47,7 @@ if(isset($_REQUEST['calc']))
 <link rel="stylesheet" type="text/css" href="css/style.css">
 <link rel="stylesheet" type="text/css" href="css/login.css">
 
-<title>Real Estate </title>
+<title>EMI Calculator </title>
 </head>
 <body>
 

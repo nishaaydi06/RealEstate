@@ -243,7 +243,7 @@ With years of industry experience, they help clients make safe and profitable pr
             <div class="container">
                 <div class="row">
                     <div class="col-lg-12">
-                        <h2 class="text-secondary double-down-line text-center mb-5">How It Work</h2>
+                        <h2 class="text-secondary double-down-line text-center mb-5">How It Works</h2>
                         </div>
                 </div>
                 <div class="row">
@@ -357,7 +357,7 @@ We assist you through the final steps to ensure a smooth and hassle-free transac
                             <div class="overflow-hidden position-relative overlay-secondary hover-zoomer mx-n13 z-index-9"> <img src="images/thumbnail4/1.jpg" alt="">
                                 <div class="text-white xy-center z-index-9 position-absolute text-center w-100">
 									<?php
-										$query=mysqli_query($con,"SELECT count(state), property.* FROM property where city='Olisphis'");
+										$query=mysqli_query($con,"SELECT count(state), property.* FROM property where city='Rajkot'");
 											while($row=mysqli_fetch_array($query))
 												{
 										?>
@@ -372,7 +372,7 @@ We assist you through the final steps to ensure a smooth and hassle-free transac
                             <div class="overflow-hidden position-relative overlay-secondary hover-zoomer mx-n13 z-index-9"> <img src="images/thumbnail4/2.jpg" alt="">
                                 <div class="text-white xy-center z-index-9 position-absolute text-center w-100">
 									<?php
-										$query=mysqli_query($con,"SELECT count(state), property.* FROM property where city='Awrerton'");
+										$query=mysqli_query($con,"SELECT count(state), property.* FROM property where city='Kolkata'");
 											while($row=mysqli_fetch_array($query))
 												{
 										?>
@@ -387,7 +387,7 @@ We assist you through the final steps to ensure a smooth and hassle-free transac
                             <div class="overflow-hidden position-relative overlay-secondary hover-zoomer mx-n13 z-index-9"> <img src="images/thumbnail4/3.jpg" alt="">
                                 <div class="text-white xy-center z-index-9 position-absolute text-center w-100">
                                     <?php
-										$query=mysqli_query($con,"SELECT count(state), property.* FROM property where city='Floson'");
+										$query=mysqli_query($con,"SELECT count(state), property.* FROM property where city='Mumbai'");
 											while($row=mysqli_fetch_array($query))
 												{
 										?>
@@ -402,7 +402,7 @@ We assist you through the final steps to ensure a smooth and hassle-free transac
                             <div class="overflow-hidden position-relative overlay-secondary hover-zoomer mx-n13 z-index-9"> <img src="images/thumbnail4/4.jpg" alt="">
                                 <div class="text-white xy-center z-index-9 position-absolute text-center w-100">
                                     <?php
-										$query=mysqli_query($con,"SELECT count(state), property.* FROM property where city='Ulmore'");
+										$query=mysqli_query($con,"SELECT count(state), property.* FROM property where city='Ahmedabad'");
 											while($row=mysqli_fetch_array($query))
 												{
 										?>
